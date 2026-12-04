@@ -1,3 +1,4 @@
+<img width="1500" height="500" alt="Banneryasmin" src="https://github.com/user-attachments/assets/827a8918-2838-4075-b5aa-e5261b9124f8" />
 
 <p align="center">
 <img src="banner.png" alt="Banner da Yasmin Neves" width="100%" />
