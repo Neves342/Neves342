@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**Neves342/Neves342** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<img src="banner.png" alt="Banner da Yasmin Neves" width="100%" />
+</p>
 
-Here are some ideas to get you started:
+#  👩‍💻 Yasmin Neves 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**`Desenvolvedora FullStack`**
+
+Olá, me chamo Yasmin Neves, do Pará. Atualmente estudo Análise e Desenvolvimento de Sistemas na Estácio e curso o técnico em Desenvolvimento de Sistemas no Senac. Estou em desenvolvimento e em busca de experiências para crescer na área de tecnologia.
+
+
+## • Meu momento
+
+![Formação](https://img.shields.io/badge/CURSANDO-ADS_na_Estácio-7C6BC4?style=for-the-badge)
+![Técnico](https://img.shields.io/badge/TÉCNICO-Senac-9D8FD6?style=for-the-badge)
+
+
+---
+
+
+
