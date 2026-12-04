@@ -3,7 +3,7 @@
 
 #  👩‍💻 Yasmin Neves 
 
-**`Desenvolvedora FullStack`**
+**`Desenvolvedora Full Stack`**
 
 Olá, me chamo Yasmin Neves, do Pará. Atualmente estudo Análise e Desenvolvimento de Sistemas na Estácio e curso o técnico em Desenvolvimento de Sistemas no Senac. Estou em desenvolvimento e em busca de experiências para crescer na área de tecnologia.
 
